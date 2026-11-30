@@ -1704,7 +1704,7 @@ elif nav_page == "💻 GitHub Q&A":
                                 github_repo_url.strip()
                             )
                         },
-                        timeout=120,
+                        timeout=(10, 600),
                     )
 
                     if response.status_code == 200:
