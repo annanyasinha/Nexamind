@@ -86,7 +86,8 @@ class EmbeddingPipeline:
             return float(match.group(1)) + 1
 
         return min(5 * (2 ** attempt), 60)
-
+        
+        
     def embed_chunks(
         self,
         chunks: List[Any],
